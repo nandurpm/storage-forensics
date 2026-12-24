@@ -34,7 +34,7 @@ Install **Node.js 22+** and pnpm. The browser report is served only over `127.0.
 | Generate synthetic demo only | `./run-local.sh demo --out reports/demo` | `run-local.cmd demo --out reports\demo` |
 | Serve a local report | `./run-local.sh serve reports/scan --port=4082` | `run-local.cmd serve reports\scan --port=4082` |
 
-The demo creates clearly labeled **synthetic fixtures** beneath `reports/synthetic-fixture`; it does not scan personal folders. Generated reports live in the selected output directory as `storage-forensics.html` and `storage-forensics.json`. There is no hosted website URL for this repository.
+The demo uses clearly labeled, static **synthetic metadata**; it does not scan any folder or query filesystem capacity. The separate test fixture generator requires an empty directory. Generated reports live in the selected output directory as `storage-forensics.html` and `storage-forensics.json`. The hosted demo is separate from locally generated private reports.
 
 ## Snapshot interpretation
 
@@ -57,7 +57,7 @@ MIT.
 
 ## Live Render Demo
 
-A responsive, synthetic/demo report is available at [https://storage-forensics.onrender.com](https://storage-forensics.onrender.com). The hosted view is read-only and preserves the repository's documented local-first boundaries.
+A responsive, synthetic/demo report is available at [https://storage-forensics.onrender.com](https://storage-forensics.onrender.com). The hosted view uses only static synthetic metadata in memory, with no filesystem capacity query or report-directory discovery. It preserves the repository's documented local-first boundaries.
 
 <!-- render-live-url:https://storage-forensics.onrender.com -->
 
